@@ -3,6 +3,7 @@ import { Github, Twitter, Mail, ArrowRight } from "lucide-react";
 export default function Home() {
   return (
     <main className="relative min-h-screen w-full overflow-hidden bg-stone-950 px-6 py-24 sm:px-12 md:py-32 lg:px-24">
+      <h1>Speaker: Son.lai</h1>
       {/* Background elements */}
       <div className="noise-bg"></div>
       <div className="absolute top-[-10%] left-[-10%] h-[40vw] w-[40vw] rounded-full bg-lime-500/10 blur-[120px] mix-blend-screen pointer-events-none"></div>
